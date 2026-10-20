@@ -2,22 +2,7 @@
 
 #' Moored CTD netCDF template
  #'
-#' @param obj an odf object from oce which contains mctd data
-#' @param metadata a csv file following the standard template which includes all
-#'   necessary metadata
-#' @param filename the desired name for the netCDF file produced, if left NULL
-#'   the default will conform to BIO naming conventions
-#'
-#'
-#' @return netCDF file with a maximum of 12 variables
-#' @export
-#'
-#' @examples
-#' file <- list.files('.', pattern = "MCTD*...*.ODF")
-#' obj <- read.odf(file)
-#' metadata <- 'MCTD_SAMPLE_METADATA.csv'
-#' mctd_nc(obj, metadata)
-#'
+#' obj an odf object from oce which contains mctd data
 
 mctd_nc <- function(obj,location_description, info_url, cruise_name, 
                     vessel_icescode,vessel_NERC, f, metadata, filename = NULL){
