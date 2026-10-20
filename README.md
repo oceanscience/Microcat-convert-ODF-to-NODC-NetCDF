@@ -1,4 +1,4 @@
-Description:  Script to read ODF files from moored Microcats, add meta data, make compliant with ACDD, CF and IOOS and convert to NetCDF
+Description:  Script to read ODF files from moored Microcats, add meta data, make compliant with ACDD, CF and IOOS and convert to NetCDF. the file MCTD_netCDF_format.docx outlines the variable attributes and global attributes.
 install packages: 0install_libs.R
 
 INPUT: ODF files of moored Microcat data, GF3 Code Map_final_v2.csv, Shared_models_vessel_BIO.csv, 
